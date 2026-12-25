@@ -1,0 +1,4 @@
+minimumReleaseAgeExclude:
+  - '@inkdropapp/*'
+  - codemirror-power-mode
+  - '@codemirror/view@6.44.5'
