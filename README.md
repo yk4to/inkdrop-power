@@ -4,6 +4,8 @@
 
 ![demo](./demo.gif)
 
+_Recorded in a CodeMirror 6 editor outside Inkdrop, with shake turned on. Colors follow your theme._
+
 Particles fly from the cursor as you type, and the editor can shake too.
 
 It is built on [codemirror-power-mode](https://github.com/yk4to/codemirror-power-mode).
