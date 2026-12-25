@@ -2,13 +2,15 @@
 
 > Inkdrop plugin that turns on power mode
 
+![version](https://inkdrop-plugin-badge.vercel.app/api/version/power) ![downloads](https://inkdrop-plugin-badge.vercel.app/api/downloads/power) ![license](https://img.shields.io/github/license/yk4to/inkdrop-power?style=plastic)
+
 ![demo](./demo.gif)
 
 _Recorded in a CodeMirror 6 editor outside Inkdrop, with shake turned on. Colors follow your theme._
 
 Particles fly from the cursor as you type, and the editor can shake too.
 
-It is built on [codemirror-power-mode](https://github.com/yk4to/codemirror-power-mode).
+It is built on [codemirror-power-mode](https://github.com/yk4to/codemirror-power-mode). The effects originally come from [chinchang/code-blast-codemirror](https://github.com/chinchang/code-blast-codemirror).
 
 ## Install
 
