@@ -2,13 +2,11 @@
 
 > Inkdrop plugin that turns on power mode
 
-![](https://inkdrop-plugin-badge.vercel.app/api/version/power) ![](https://inkdrop-plugin-badge.vercel.app/api/downloads/power) ![](https://img.shields.io/github/license/Luke-1220/inkdrop-power?style=plastic)
-
 ![demo](./demo.gif)
 
-This is a Inkdrop plugin that turns on power modes with shake and particles.
+Particles fly from the cursor as you type, and the editor can shake too.
 
-Most codes of this plugin are from [chinchang/code-blast-codemirror](https://github.com/chinchang/code-blast-codemirror).
+It is built on [codemirror-power-mode](https://github.com/yk4to/codemirror-power-mode).
 
 ## Install
 
@@ -16,26 +14,35 @@ Most codes of this plugin are from [chinchang/code-blast-codemirror](https://git
 ipm install power
 ```
 
-## Config
+Requires Inkdrop v6.5.0 or later.
+
+## Settings
 
 Preferences -> Plugins -> power -> Settings
 
-| Title | Default Value | Description |
-| ---- | ---- | ---- |
-| Enable Effect | On | Select if you enable particles effects. |
-| Effect Type | 1 | Select effect types to use. |
-| Enable Shake | Off | Select if you enable shake. |
+| Title     | Default | Description                                                                     |
+| --------- | ------- | ------------------------------------------------------------------------------- |
+| Effect    | `spark` | `spark` throws small squares upwards, `float` scatters shrinking bubbles.       |
+| Particles | `10`    | Maximum number of particles per keystroke, up to 100. Set `0` to turn them off. |
+| Shake     | `0`     | Shake distance in pixels, up to 50. Set `0` to turn it off.                     |
 
-## Known Issues
-
-- After you have turned off the plugin, you will need to reload the window to enable it again.
+Nothing moves if your system is set to reduce motion.
 
 ## Changelog
 
+### 2.0.0
+
+- Support Inkdrop v6 and require v6.5.0 or later
+- Rewrite with [codemirror-power-mode](https://github.com/yk4to/codemirror-power-mode)
+- Replace the settings: choose the effect by name, and set the amount of particles and shake
+- Apply setting changes right away
+- Fix the plugin needing a reload after being turned off
+
 ### 1.0.1
 
-* Fixed a bug that tried to getComputedStyle from a non-existent node.
+- Fixed a bug that tried to getComputedStyle from a non-existent node.
 
 ### 1.0.0 - First Release
-* Every feature added
-* Every bug fixed
+
+- Every feature added
+- Every bug fixed
